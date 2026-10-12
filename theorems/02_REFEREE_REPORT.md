@@ -95,8 +95,11 @@ gives `(H)` on every `[0,T']`, `T' < T_*`. It fails at two points, neither of th
   `R^3 x [0,T)`, that is, `H^3` mass escaping to spatial infinity. Smoothness plus (7) does not
   forbid that; the field above shows the two classes differ.
 
-So `(H)` cannot be discharged, and neither can `(H*)`. Both must be carried. The note is right to
+So `(H)` cannot be discharged from the note as written, and neither can `(H*)`; both must be
+carried there. (The addendum `02_ADDENDUM_uniqueness_2026-09-08.md` later discharges `(H*)`, hence
+`(H)`; its Prop E and Cor C2 are ENCLOSED on the CKN proposition it cites.) The note is right to
 carry a hypothesis; it is wrong about which one, and wrong that part (i) escapes it.
+[corrected 2026-10-12 after grading pass r7, see ESTATE_GRADING_2026-10-12.md §9]
 
 **Severity: MAJOR.** The theorem as stated is not established. With `(H*)` it is.
 

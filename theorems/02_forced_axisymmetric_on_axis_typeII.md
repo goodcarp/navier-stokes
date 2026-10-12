@@ -1,4 +1,6 @@
-# Forced axisymmetric Navier-Stokes in the Clay (C) class: singularities are on the axis and are Type II
+# Forced axisymmetric Navier-Stokes in the Clay (C) class: singularities are on the axis and, under (Dec), are Type II
+
+[corrected 2026-10-12 after grading pass r7, see ESTATE_GRADING_2026-10-12.md §9]
 
 Date: 2026-09-08. Seat: sub-seat of the HOLD UP SHIPS campaign.
 Companion: `FENCES_forced_NS_blowup.md` in this directory (referred to below as [FENCES]).
@@ -111,7 +113,8 @@ splits into an unconditional half and a conditional half.
 > (H) itself or (Dec). Under (H*) together with `sup_{t<T} |u(x,t)| -> 0` as `|x| -> inf`,
 > `Sigma` is also nonempty.
 >
-> **(ii) Type II.** Assume (H*). Then:
+> **(ii) Type II, under (Dec) (part (ii-b)).** Assume (H*). Then:
+> [corrected 2026-10-12 after grading pass r7, see ESTATE_GRADING_2026-10-12.md §9]
 >
 > **(ii-a)** There is no constant `C_* < inf` with
 >

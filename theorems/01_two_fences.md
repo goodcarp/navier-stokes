@@ -351,7 +351,10 @@ scope condition and I flag it rather than paper over it.
 `u in L^inf_t L^2 ∩ L^2_t H^1` by Step 1 of Lemma A (the energy inequality bounds
 `nu ∫_0^T ||grad u||_2^2 dt`), `p in L^{5/3}_{t,x}` locally (Leray pressure; `u in L^{10/3}_{t,x}`
 by interpolation, then Calderón-Zygmund), `f in L^q` with `q > 5/2`, and the local energy
-inequality holds with equality for a classical solution. CKN Proposition 2 (Ulm notes
+inequality holds with equality for a classical solution. The backward-cylinder form of CKN's
+criterion (F.-H. Lin 1998; Ladyzhenskaya-Seregin 1999, both cited above, force hypotheses not
+checked; CKN's own Proposition 2 uses shifted cylinders `Q*_r` that reach past the top time, per
+both r7 grading seats, CKN 1982 still not accessed; Ulm notes
 Proposition 5.1: if `limsup_{r->0} r^{-1} ∫∫_{Q_r(x_0,T)} |grad u|^2 <= eps_3` then `u` is
 bounded on a smaller backward cylinder at `(x_0,T)`) therefore gives, for every
 `x_0 in Sigma`, `limsup_{r->0} r^{-1} ∫∫_{Q_r(x_0,T)} |grad u|^2 > eps_3`. The Vitali covering
@@ -364,6 +367,7 @@ J. Serrin, Arch. Ration. Mech. Anal. **9** (1962), 187-195. That route needs `v`
 the global energy inequality, which the CKN construction provides but the definition of a
 suitable weak solution does not, and I had not verified a forced statement page-by-page; it
 is replaced by the argument above.*)
+[corrected 2026-10-12 after grading pass r7, see ESTATE_GRADING_2026-10-12.md §9]
 
 (iii) *Parabolic measure on a single time slice, and the circle.* Covering `Sigma x {T}` by
 parabolic cylinders `Q_{r_i} = B_{r_i} x (t_i - r_i^2, t_i)` and intersecting with the slice
@@ -636,9 +640,11 @@ Ulm `SeminarCKN207.pdf`). Applied unless stated otherwise.
    `[0,T+delta)`; one sentence on parabolic smoothing added to Step 3.
 5. *2.2 step (ii), weak-strong uniqueness.* Confirmed: the CKN definition of a suitable weak
    solution carries only the local energy inequality, and the step is not needed. Applied:
-   step (ii) replaced by the backward-cylinder argument (CKN Proposition 2 applied to the
+   step (ii) replaced by the backward-cylinder argument (the backward-cylinder form of CKN's
+   criterion, Lin 1998 / Ladyzhenskaya-Seregin 1999, applied to the
    classical solution on `Q_r(x_0,T) ⊂ R^3 x [0,T)`, then the Vitali cover); the old route is
    recorded in a parenthetical. Table row and header updated.
+   [corrected 2026-10-12 after grading pass r7, see ESTATE_GRADING_2026-10-12.md §9]
 6. *2.3 Tang-Yu.* Confirmed: Ren-Wang-Wu Remark 1.3 gives the force hypothesis
    `q' > (9+6a)/(4a+1)` and Remark 1.2 gives the parabolic measure and the endpoint `a = 3/4`
    for smooth solutions at the first blow-up time; Kwon-Ożański arXiv:2010.12105 states the
