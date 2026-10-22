@@ -422,3 +422,24 @@ items 1 and 2 and replaced by "given (5) and `(H*)`".
    the sense the theorems need is trivial, and the lattice-compatible symmetry class is untouched by
    any of this.
 5. Nothing here narrows the corridor further, and nothing here opens it. FL-000 stands.
+
+## CORRECTION 2026-10-22 (appended by the R-21 seat; original text above untouched)
+
+Line 98 of this report says "`(H)` cannot be discharged from the note as written, and neither can
+`(H*)`; both must be carried there." Read as a statement about the note of 2026-09-08 as it
+stood, that sentence was right when written and is still right of that note's own argument. As a
+statement about the theorem's standing hypothesis it is superseded: the addendum
+`02_ADDENDUM_uniqueness_2026-09-08.md` (Prop D, Lemma U, Prop E, Cor C2; summary lines 10-12 and
+the table at lines 23-27) discharges (H*) in the Clay class, with the force (5) and `div f = 0`.
+Line 99's parenthetical already says so; line 413 item 1 ("(H*) is not discharged, and this
+review does not discharge it") is likewise a statement about this review only.
+
+Status of the discharge, so the correction does not overstate: Corollary C1 is PROVED and
+independent of CKN (addendum line 576); Proposition E and Corollary C2 are ENCLOSED, because they
+rest on the one-scale epsilon-regularity criterion verified only in a secondary source (addendum
+lines 370-388, 638) and its force hypothesis, not read at source in 2026-09 or in the 2026-10-22
+pass (see `02_ERRATUM_2026-10-22.md` E3). A second independent line confirmed the discharge modulo
+that citation (`02_ADDENDUM_uniqueness_XVENDOR_2026-09-08.md`). So: "(H*) cannot be discharged"
+is refuted by the addendum up to the ENCLOSED citation; "(H*) is discharged" is not an
+unconditional PROVED either. `(Dec)` is not touched by the addendum and remains a hypothesis of
+part (ii-b) (line 417 stands).
